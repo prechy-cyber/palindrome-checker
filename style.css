@@ -1,0 +1,121 @@
+/* Removed all invalid CSS blocks */
+/* Removed invalid old CSS */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  display: flex;
+
+.container {
+  background: #fff;
+  padding: 2.5rem 2rem 2rem 2rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 32px rgba(60, 60, 120, 0.15);
+  max-width: 350px;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.8s;
+}
+
+.title {
+  margin-bottom: 1.2rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #6c63ff;
+  letter-spacing: 1px;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+
+input[type="text"] {
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 0.7rem;
+  outline: none;
+  transition: border 0.2s;
+  flex: 1;
+}
+input[type="text"]:focus {
+  border-color: #6c63ff;
+}
+
+button {
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  background: linear-gradient(90deg, #6c63ff 0%, #a8edea 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.7rem;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(108,99,255,0.08);
+  transition: background 0.2s, transform 0.2s;
+}
+button:hover {
+  background: linear-gradient(90deg, #6c63ff 0%, #fed6e3 100%);
+  transform: translateY(-2px) scale(1.04);
+}
+
+#result {
+  margin-top: 1.2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  min-height: 2.2rem;
+  transition: color 0.3s, opacity 0.3s;
+  opacity: 0.95;
+}
+
+footer {
+  margin-top: 2rem;
+  color: #888;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 1.2rem 0.5rem 1.2rem 0.5rem;
+    max-width: 95vw;
+  }
+  .title {
+    font-size: 1.3rem;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    input, button {
+      padding: 8px;
+      font-size: 16px;
+    }
+    #result {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    #history {
+      margin-top: 30px;
+      text-align: left;
+      display: inline-block;
+    }
+    .palindrome {
+      color: green;
+    }
+    .not-palindrome {
+      color: red;
+    } 
